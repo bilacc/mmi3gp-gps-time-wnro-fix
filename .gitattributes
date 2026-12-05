@@ -1,0 +1,8 @@
+*.sh text eol=lf
+*.flag text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+sdcard/copie_scr.sh binary
+sdcard/gps_fix/g5_wnro_2025.cfg binary
+sdcard/gps_fix/tools/* binary
+sdcard/gps_fix/screens/*.png binary

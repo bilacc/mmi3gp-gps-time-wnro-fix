@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+gps_fix_report/
+*.zip
+.DS_Store
+Thumbs.db
