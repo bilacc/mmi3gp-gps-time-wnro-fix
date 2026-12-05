@@ -1,6 +1,8 @@
-# Technical Root-Cause Analysis: Audi MMI 3G+ (`K0942`) GPS Time Greyed-Out & 2025 ANTARIS 4 WNRO Bug
+# Technical Root-Cause Analysis: Audi MMI 3G+ (`K0942`) GPS Time Greyed-Out & ANTARIS 4 Receiver Week-Window Rollover
 
 This document summarizes the SH4 QNX 6.3.2 reverse-engineering findings from `HN+_EU_AU3G_K0942_3` (`8R0906961FC`, `MU9498`) and live vehicle validation on a **2013 Audi A4 B8.5 TDI (HW 41)**.
+
+> Note: This issue is a **u-blox ANTARIS 4 firmware pivot-date week-window rollover** (1,024 weeks after `U500.gpb`'s April 12, 2006 / week `1370` compile epoch → expired **November 23, 2025**), distinct from the standard GPS broadcast epoch rollovers (April 2019 / November 2038). The `+7,168`-day (`+1,024`-week) hook in `vdev-flexgps_wnro` covers **`2025-11-23` through `2044-08-16`** (the upper `year < 2025` guard).
 
 ---
 
