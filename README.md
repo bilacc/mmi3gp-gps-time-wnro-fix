@@ -130,7 +130,9 @@ sloginfo (after live swap):
 **Observed vehicle result**: After ~1–2 minutes outdoors, **CAR → Setup MMI → Time/Date → Time source → GPS** became selectable, synced to the current 2026 date & time, illuminated the **satellite clock icon** on the instrument cluster, and persisted across a 5-hour parked sleep cycle.
 
 ### Confirmed Units (Community Reports Welcome!)
-Only **one vehicle** has been live-tested so far. If you test this on another Audi MMI 3G+ unit (HW 41, or diagnostic reports from HW 21/31/51/61/62), please open a **GitHub Issue** with your `SD/gps_fix_report/run-*/summary.txt` (and optional dashboard/menu photos) so we can expand this table:
+Only **one vehicle** has been live-tested so far. If you test this on another Audi MMI 3G+ unit (HW 41, or diagnostic reports from HW 21/31/51/61/62), please open a **GitHub Issue** with your `SD/gps_fix_report/run-*/summary.txt` (and optional dashboard/menu photos) so we can expand this table.
+
+> **Privacy Notice Before Sharing Logs**: Only share `summary.txt` (not raw `sloginfo_full.txt` or `DataPST.db` backups), and review/scrub any text you post for personal or vehicle-identifying data such as **VIN**, **MMI/SD/device serial numbers**, **GPS coordinates**, **Bluetooth phone names/MAC addresses**, or **Wi-Fi SSIDs/credentials**.
 
 | Vehicle | Software Train | HW Revision (`hwSample`) | Mode Tested | Result |
 | :--- | :--- | :--- | :--- | :--- |
